@@ -1,17 +1,15 @@
-# flutter_mqtt_work_1
+# 智慧溫濕度監控系統 (Flutter App)
 
-A new Flutter project.
+這是一個基於 Flutter 開發的智慧監控系統，能夠透過 MQTT 協定接收 ESP32 的溫濕度資料，並即時控制 LED 狀態。
 
-## Getting Started
+## 核心功能
+* **即時監控**：即時顯示溫濕度數值與變化圖表。
+* **LED 控制**：矩陣式按鈕控制遠端 LED (ON/OFF/Flash/Timer)。
+* **自動重連**：支援 App 背景喚醒自動重連 MQTT。
+* **數據匯出**：支援將歷史紀錄匯出為 CSV 檔案。
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 使用技術
+* Flutter / Dart
+* MQTT (mqtt_client)
+* fl_chart (動態圖表)
+* share_plus (檔案分享)
