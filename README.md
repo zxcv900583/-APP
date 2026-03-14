@@ -13,3 +13,5 @@
 * MQTT (mqtt_client)
 * fl_chart (動態圖表)
 * share_plus (檔案分享)
+
+搭配Wokwi線上模擬ESP32 https://wokwi.com/projects/458298760556964865
